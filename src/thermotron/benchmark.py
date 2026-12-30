@@ -96,11 +96,16 @@ def timed_call(
 ) -> tuple[Any, float, dict[str, Any]]:
     before = clock_guard.wake()
     synchronize()
+    torch.cuda.reset_peak_memory_stats()
     started = time.perf_counter()
     result = function()
     synchronize()
     elapsed = time.perf_counter() - started
-    return result, elapsed, {"before": before, "after": clock_guard.read_state()}
+    return result, elapsed, {
+        "before": before,
+        "after": clock_guard.read_state(),
+        "peak_memory_allocated_bytes": int(torch.cuda.max_memory_allocated()),
+    }
 
 
 def summarize_timings(
@@ -209,6 +214,7 @@ def benchmark_prompt(
     return {
         "baseline": baseline_summary,
         "optimized": optimized_summary,
+        "input_tokens": prompt_length,
         "speedup": round(speedup, 3),
         "token_identical": token_identical,
         "baseline_output_sha256": token_digest(baseline_ids),

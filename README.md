@@ -28,7 +28,7 @@ Tested with Qwen2.5-0.5B on an RTX 3050 6GB Laptop GPU, Python 3.12.10, PyTorch 
 | List generation | 78.4 tok/s | 92.7 tok/s | 1.18× |
 | **Geometric mean** | — | — | **1.62×** |
 
-All five workloads passed exact token-ID validation, and every timed run reproduced the verified output. Each workload used three warmup runs and five interleaved timed runs per implementation with a 64-token generation limit. The complete raw timings, output digests, acceptance rates, and GPU clock records are in [`results/benchmark-static.json`](results/benchmark-static.json).
+All five workloads passed exact token-ID validation, and every timed run reproduced the verified output. Each workload used three warmup runs and five interleaved timed runs per implementation with a 64-token generation limit. The complete raw timings, input-token counts, output digests, acceptance rates, memory measurements, and GPU clock records are in [`results/benchmark-static.json`](results/benchmark-static.json). See [`results/README.md`](results/README.md) for metric definitions and scope limitations.
 
 ## Requirements
 
