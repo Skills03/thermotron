@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thermotron"
+version = "0.1.0"
+description = "Target-verified prompt-lookup decoding with CUDA Graphs"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Rishabh Kharyal" }]
+dependencies = [
+    "torch>=2.5,<3",
+    "transformers>=5.8,<6",
+]
+
+[project.scripts]
+thermotron = "thermotron.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
