@@ -21,12 +21,12 @@ Tested with Qwen2.5-0.5B on an RTX 3050 6GB Laptop GPU, Python 3.12.10, PyTorch 
 
 | Workload | HF StaticCache | Thermotron | Median latency speedup |
 |---|---:|---:|---:|
-| Summarization | 70.4 tok/s | 181.0 tok/s | 2.57× |
-| Explanation | 63.2 tok/s | 91.1 tok/s | 1.44× |
-| Code generation | 68.7 tok/s | 84.7 tok/s | 1.23× |
-| Repetition | 48.5 tok/s | 100.2 tok/s | 2.06× |
-| List generation | 78.4 tok/s | 92.7 tok/s | 1.18× |
-| **Geometric mean** | — | — | **1.62×** |
+| Summarization | 35.9 tok/s | 110.1 tok/s | 3.07× |
+| Explanation | 53.8 tok/s | 66.1 tok/s | 1.23× |
+| Code generation | 63.1 tok/s | 63.3 tok/s | 1.00× |
+| Repetition | 31.9 tok/s | 76.6 tok/s | 2.40× |
+| List generation | 52.5 tok/s | 57.3 tok/s | 1.09× |
+| **Geometric mean** | — | — | **1.58×** |
 
 All five workloads passed exact token-ID validation, and every timed run reproduced the verified output. Each workload used three warmup runs and five interleaved timed runs per implementation with a 64-token generation limit. The complete raw timings, input-token counts, output digests, acceptance rates, memory measurements, and GPU clock records are in [`results/benchmark-static.json`](results/benchmark-static.json). See [`results/README.md`](results/README.md) for metric definitions and scope limitations.
 
@@ -126,7 +126,7 @@ Prompt lookup can provide few proposals when generated text does not reuse promp
 
 **Thermotron — CUDA-Graph Speculative Decoding | Python, PyTorch, CUDA, Hugging Face**
 
-- Accelerated Qwen2.5-0.5B greedy decoding by **1.62× geometric mean** across five workloads on an RTX 3050, with up to **2.57×** speedup against compiled Hugging Face StaticCache and token-identical output.
+- Accelerated Qwen2.5-0.5B greedy decoding by **1.58× geometric mean** across five workloads on an RTX 3050, with up to **3.07×** speedup against compiled Hugging Face StaticCache and token-identical output.
 - Implemented CUDA Graphs, static KV-cache rollback, suffix-automaton prompt lookup, and pinned-memory transfers; built a reproducible validator and interleaved benchmark with per-run GPU clock tracking.
 
 ## Package layout

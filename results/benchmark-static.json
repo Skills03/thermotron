@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-28T08:55:07.711990+00:00",
+  "created_at": "2026-12-30T01:56:49.817669+00:00",
   "model": "Qwen/Qwen2.5-0.5B",
   "baseline": "static",
   "decoding": "greedy",
@@ -23,225 +23,236 @@
     "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
   },
   "prompt_count": 5,
-  "geometric_mean_speedup": 1.619,
+  "geometric_mean_speedup": 1.582,
   "all_token_identical": true,
   "results": [
     {
       "baseline": {
         "runs_ms": [
-          681.707,
-          605.105,
-          788.779,
-          672.164,
-          861.186
+          1343.026,
+          839.176,
+          1036.318,
+          1337.956,
+          4379.916
         ],
-        "median_ms": 681.707,
-        "mean_ms": 721.788,
-        "min_ms": 605.105,
-        "max_ms": 861.186,
+        "median_ms": 1337.956,
+        "mean_ms": 1787.278,
+        "min_ms": 839.176,
+        "max_ms": 4379.916,
         "generated_tokens": 48,
-        "median_tokens_per_second": 70.411,
+        "median_tokens_per_second": 35.876,
         "gpu_states": [
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1987,
-              "memory_clock_mhz": 7000,
-              "power_watts": 44.18,
-              "temperature_celsius": 57,
-              "utilization_percent": 67
+              "pstate": "P3",
+              "sm_clock_mhz": 1980,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.88,
+              "temperature_celsius": 60,
+              "utilization_percent": 36
             },
             "after": {
-              "pstate": "P0",
+              "pstate": "P3",
               "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 49.14,
-              "temperature_celsius": 58,
-              "utilization_percent": 50
-            }
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.1,
+              "temperature_celsius": 61,
+              "utilization_percent": 14
+            },
+            "peak_memory_allocated_bytes": 1032890880
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 38.63,
-              "temperature_celsius": 58,
-              "utilization_percent": 67
+              "pstate": "P3",
+              "sm_clock_mhz": 1920,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.99,
+              "temperature_celsius": 61,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 49.17,
-              "temperature_celsius": 58,
-              "utilization_percent": 65
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1770,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.17,
+              "temperature_celsius": 61,
+              "utilization_percent": 52
+            },
+            "peak_memory_allocated_bytes": 1032890880
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.81,
-              "temperature_celsius": 58,
-              "utilization_percent": 65
+              "pstate": "P3",
+              "sm_clock_mhz": 1965,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.98,
+              "temperature_celsius": 62,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 47.76,
-              "temperature_celsius": 58,
-              "utilization_percent": 51
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1807,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.27,
+              "temperature_celsius": 62,
+              "utilization_percent": 53
+            },
+            "peak_memory_allocated_bytes": 1032890880
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 38.96,
-              "temperature_celsius": 59,
-              "utilization_percent": 4
+              "pstate": "P3",
+              "sm_clock_mhz": 1965,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.86,
+              "temperature_celsius": 64,
+              "utilization_percent": 83
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 47.9,
-              "temperature_celsius": 59,
-              "utilization_percent": 31
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1612,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.58,
+              "temperature_celsius": 63,
+              "utilization_percent": 42
+            },
+            "peak_memory_allocated_bytes": 1032890880
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 44.94,
-              "temperature_celsius": 59,
-              "utilization_percent": 31
+              "pstate": "P3",
+              "sm_clock_mhz": 1965,
+              "memory_clock_mhz": 5500,
+              "power_watts": 27.98,
+              "temperature_celsius": 65,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 45.16,
-              "temperature_celsius": 59,
-              "utilization_percent": 46
-            }
+              "pstate": "P5",
+              "sm_clock_mhz": 1927,
+              "memory_clock_mhz": 810,
+              "power_watts": 21.26,
+              "temperature_celsius": 63,
+              "utilization_percent": 88
+            },
+            "peak_memory_allocated_bytes": 1032890880
           }
         ]
       },
       "optimized": {
         "runs_ms": [
-          265.207,
-          280.76,
-          274.031,
-          256.951,
-          225.441
+          436.107,
+          322.423,
+          375.09,
+          476.689,
+          466.76
         ],
-        "median_ms": 265.207,
-        "mean_ms": 260.478,
-        "min_ms": 225.441,
-        "max_ms": 280.76,
+        "median_ms": 436.107,
+        "mean_ms": 415.414,
+        "min_ms": 322.423,
+        "max_ms": 476.689,
         "generated_tokens": 48,
-        "median_tokens_per_second": 180.991,
+        "median_tokens_per_second": 110.065,
         "gpu_states": [
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.52,
-              "temperature_celsius": 58,
-              "utilization_percent": 50
+              "pstate": "P3",
+              "sm_clock_mhz": 1980,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.89,
+              "temperature_celsius": 61,
+              "utilization_percent": 78
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.78,
-              "temperature_celsius": 58,
-              "utilization_percent": 61
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1965,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.15,
+              "temperature_celsius": 61,
+              "utilization_percent": 76
+            },
+            "peak_memory_allocated_bytes": 1055740928
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 46.53,
-              "temperature_celsius": 58,
-              "utilization_percent": 11
+              "pstate": "P3",
+              "sm_clock_mhz": 1935,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.32,
+              "temperature_celsius": 61,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 40.08,
-              "temperature_celsius": 58,
-              "utilization_percent": 67
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1905,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.71,
+              "temperature_celsius": 61,
+              "utilization_percent": 56
+            },
+            "peak_memory_allocated_bytes": 1055740928
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 44.71,
-              "temperature_celsius": 58,
-              "utilization_percent": 0
+              "pstate": "P3",
+              "sm_clock_mhz": 1980,
+              "memory_clock_mhz": 5500,
+              "power_watts": 26.29,
+              "temperature_celsius": 63,
+              "utilization_percent": 36
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 45.94,
-              "temperature_celsius": 58,
-              "utilization_percent": 47
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1957,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.72,
+              "temperature_celsius": 63,
+              "utilization_percent": 53
+            },
+            "peak_memory_allocated_bytes": 1055740928
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 43.35,
-              "temperature_celsius": 58,
-              "utilization_percent": 47
+              "pstate": "P3",
+              "sm_clock_mhz": 1965,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.86,
+              "temperature_celsius": 63,
+              "utilization_percent": 89
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 38.99,
-              "temperature_celsius": 59,
-              "utilization_percent": 66
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1965,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.92,
+              "temperature_celsius": 64,
+              "utilization_percent": 25
+            },
+            "peak_memory_allocated_bytes": 1055740928
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 45.18,
-              "temperature_celsius": 59,
-              "utilization_percent": 15
-            },
-            "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.21,
-              "temperature_celsius": 59,
+              "pstate": "P3",
+              "sm_clock_mhz": 1965,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.32,
+              "temperature_celsius": 65,
               "utilization_percent": 17
-            }
+            },
+            "after": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1950,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.07,
+              "temperature_celsius": 65,
+              "utilization_percent": 82
+            },
+            "peak_memory_allocated_bytes": 1055740928
           }
         ]
       },
-      "speedup": 2.57,
+      "input_tokens": 85,
+      "speedup": 3.068,
       "token_identical": true,
       "baseline_output_sha256": "392ed71cf644978a9b645c5b0f08d903786c1c0505c31d1a0408821055bb4509",
       "optimized_output_sha256": "392ed71cf644978a9b645c5b0f08d903786c1c0505c31d1a0408821055bb4509",
@@ -259,219 +270,230 @@
     {
       "baseline": {
         "runs_ms": [
-          1018.76,
-          926.583,
-          941.696,
-          1012.622,
-          1069.841
+          1083.306,
+          1043.972,
+          1244.91,
+          1243.116,
+          1188.622
         ],
-        "median_ms": 1012.622,
-        "mean_ms": 993.9,
-        "min_ms": 926.583,
-        "max_ms": 1069.841,
+        "median_ms": 1188.622,
+        "mean_ms": 1160.785,
+        "min_ms": 1043.972,
+        "max_ms": 1244.91,
         "generated_tokens": 64,
-        "median_tokens_per_second": 63.202,
+        "median_tokens_per_second": 53.844,
         "gpu_states": [
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 53.15,
-              "temperature_celsius": 61,
-              "utilization_percent": 69
+              "pstate": "P3",
+              "sm_clock_mhz": 1942,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.96,
+              "temperature_celsius": 68,
+              "utilization_percent": 90
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.7,
-              "temperature_celsius": 61,
-              "utilization_percent": 29
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1792,
+              "memory_clock_mhz": 5500,
+              "power_watts": 30.03,
+              "temperature_celsius": 67,
+              "utilization_percent": 65
+            },
+            "peak_memory_allocated_bytes": 1030982656
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 46.87,
-              "temperature_celsius": 62,
-              "utilization_percent": 37
+              "pstate": "P3",
+              "sm_clock_mhz": 1785,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.15,
+              "temperature_celsius": 68,
+              "utilization_percent": 61
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.81,
-              "temperature_celsius": 62,
+              "pstate": "P3",
+              "sm_clock_mhz": 1912,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.39,
+              "temperature_celsius": 69,
+              "utilization_percent": 63
+            },
+            "peak_memory_allocated_bytes": 1030982656
+          },
+          {
+            "before": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1867,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.94,
+              "temperature_celsius": 69,
+              "utilization_percent": 97
+            },
+            "after": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1905,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.57,
+              "temperature_celsius": 69,
               "utilization_percent": 62
-            }
+            },
+            "peak_memory_allocated_bytes": 1030982656
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.86,
-              "temperature_celsius": 62,
-              "utilization_percent": 17
+              "pstate": "P3",
+              "sm_clock_mhz": 1897,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.36,
+              "temperature_celsius": 70,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.26,
-              "temperature_celsius": 63,
-              "utilization_percent": 58
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1897,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.8,
+              "temperature_celsius": 70,
+              "utilization_percent": 52
+            },
+            "peak_memory_allocated_bytes": 1030982656
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 47.12,
-              "temperature_celsius": 63,
-              "utilization_percent": 51
+              "pstate": "P3",
+              "sm_clock_mhz": 1890,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.98,
+              "temperature_celsius": 70,
+              "utilization_percent": 38
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.2,
-              "temperature_celsius": 63,
-              "utilization_percent": 58
-            }
-          },
-          {
-            "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.97,
-              "temperature_celsius": 63,
-              "utilization_percent": 4
+              "pstate": "P3",
+              "sm_clock_mhz": 1642,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.88,
+              "temperature_celsius": 70,
+              "utilization_percent": 68
             },
-            "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.72,
-              "temperature_celsius": 63,
-              "utilization_percent": 37
-            }
+            "peak_memory_allocated_bytes": 1030982656
           }
         ]
       },
       "optimized": {
         "runs_ms": [
-          698.626,
-          702.563,
-          695.463,
-          709.791,
-          734.248
+          950.937,
+          933.306,
+          968.021,
+          1006.622,
+          1381.938
         ],
-        "median_ms": 702.563,
-        "mean_ms": 708.138,
-        "min_ms": 695.463,
-        "max_ms": 734.248,
+        "median_ms": 968.021,
+        "mean_ms": 1048.165,
+        "min_ms": 933.306,
+        "max_ms": 1381.938,
         "generated_tokens": 64,
-        "median_tokens_per_second": 91.095,
+        "median_tokens_per_second": 66.114,
         "gpu_states": [
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.46,
-              "temperature_celsius": 61,
-              "utilization_percent": 29
+              "pstate": "P3",
+              "sm_clock_mhz": 1890,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.44,
+              "temperature_celsius": 68,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 47.13,
-              "temperature_celsius": 61,
-              "utilization_percent": 50
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1417,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.07,
+              "temperature_celsius": 67,
+              "utilization_percent": 58
+            },
+            "peak_memory_allocated_bytes": 1034037760
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 46.81,
-              "temperature_celsius": 61,
-              "utilization_percent": 50
+              "pstate": "P3",
+              "sm_clock_mhz": 1927,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.95,
+              "temperature_celsius": 69,
+              "utilization_percent": 69
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 49.99,
-              "temperature_celsius": 62,
+              "pstate": "P3",
+              "sm_clock_mhz": 1905,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.42,
+              "temperature_celsius": 68,
+              "utilization_percent": 94
+            },
+            "peak_memory_allocated_bytes": 1034037760
+          },
+          {
+            "before": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1882,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.82,
+              "temperature_celsius": 69,
+              "utilization_percent": 94
+            },
+            "after": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1890,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.24,
+              "temperature_celsius": 69,
               "utilization_percent": 92
-            }
+            },
+            "peak_memory_allocated_bytes": 1034037760
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.29,
-              "temperature_celsius": 63,
-              "utilization_percent": 12
+              "pstate": "P3",
+              "sm_clock_mhz": 1860,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.4,
+              "temperature_celsius": 69,
+              "utilization_percent": 78
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.99,
-              "temperature_celsius": 62,
-              "utilization_percent": 61
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1845,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.52,
+              "temperature_celsius": 69,
+              "utilization_percent": 94
+            },
+            "peak_memory_allocated_bytes": 1034037760
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.54,
-              "temperature_celsius": 62,
-              "utilization_percent": 61
+              "pstate": "P3",
+              "sm_clock_mhz": 1477,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.25,
+              "temperature_celsius": 70,
+              "utilization_percent": 49
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.07,
-              "temperature_celsius": 63,
-              "utilization_percent": 51
-            }
-          },
-          {
-            "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1972,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.17,
-              "temperature_celsius": 63,
+              "pstate": "P3",
+              "sm_clock_mhz": 1950,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.94,
+              "temperature_celsius": 71,
               "utilization_percent": 0
             },
-            "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 49.01,
-              "temperature_celsius": 63,
-              "utilization_percent": 73
-            }
+            "peak_memory_allocated_bytes": 1034037760
           }
         ]
       },
-      "speedup": 1.441,
+      "input_tokens": 14,
+      "speedup": 1.228,
       "token_identical": true,
       "baseline_output_sha256": "8203b63457d9028634f037f0a67337af9a3ad6ff765e2474252a2b8f6dbc68d9",
       "optimized_output_sha256": "8203b63457d9028634f037f0a67337af9a3ad6ff765e2474252a2b8f6dbc68d9",
@@ -489,219 +511,230 @@
     {
       "baseline": {
         "runs_ms": [
-          1034.508,
-          851.372,
-          894.604,
-          931.11,
-          941.436
+          1083.934,
+          1009.079,
+          1418.398,
+          1014.602,
+          924.902
         ],
-        "median_ms": 931.11,
-        "mean_ms": 930.606,
-        "min_ms": 851.372,
-        "max_ms": 1034.508,
+        "median_ms": 1014.602,
+        "mean_ms": 1090.183,
+        "min_ms": 924.902,
+        "max_ms": 1418.398,
         "generated_tokens": 64,
-        "median_tokens_per_second": 68.735,
+        "median_tokens_per_second": 63.079,
         "gpu_states": [
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 52.26,
-              "temperature_celsius": 64,
-              "utilization_percent": 93
+              "pstate": "P3",
+              "sm_clock_mhz": 1785,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.29,
+              "temperature_celsius": 72,
+              "utilization_percent": 78
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 52.19,
-              "temperature_celsius": 65,
-              "utilization_percent": 58
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1650,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.47,
+              "temperature_celsius": 72,
+              "utilization_percent": 38
+            },
+            "peak_memory_allocated_bytes": 1030982656
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.94,
-              "temperature_celsius": 65,
-              "utilization_percent": 24
+              "pstate": "P3",
+              "sm_clock_mhz": 1530,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.08,
+              "temperature_celsius": 72,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.28,
-              "temperature_celsius": 65,
-              "utilization_percent": 52
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1837,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.85,
+              "temperature_celsius": 73,
+              "utilization_percent": 68
+            },
+            "peak_memory_allocated_bytes": 1030982656
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.29,
-              "temperature_celsius": 65,
-              "utilization_percent": 52
+              "pstate": "P3",
+              "sm_clock_mhz": 1410,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.07,
+              "temperature_celsius": 73,
+              "utilization_percent": 51
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.6,
-              "temperature_celsius": 66,
-              "utilization_percent": 29
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1815,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.03,
+              "temperature_celsius": 73,
+              "utilization_percent": 15
+            },
+            "peak_memory_allocated_bytes": 1030982656
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.92,
-              "temperature_celsius": 66,
-              "utilization_percent": 0
+              "pstate": "P3",
+              "sm_clock_mhz": 1732,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.36,
+              "temperature_celsius": 73,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.41,
-              "temperature_celsius": 66,
-              "utilization_percent": 55
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1095,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.5,
+              "temperature_celsius": 72,
+              "utilization_percent": 70
+            },
+            "peak_memory_allocated_bytes": 1030982656
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.45,
-              "temperature_celsius": 66,
-              "utilization_percent": 55
+              "pstate": "P3",
+              "sm_clock_mhz": 1552,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.15,
+              "temperature_celsius": 73,
+              "utilization_percent": 61
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.48,
-              "temperature_celsius": 66,
-              "utilization_percent": 44
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1282,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.5,
+              "temperature_celsius": 73,
+              "utilization_percent": 64
+            },
+            "peak_memory_allocated_bytes": 1030982656
           }
         ]
       },
       "optimized": {
         "runs_ms": [
-          739.496,
-          798.993,
-          801.891,
-          743.656,
-          755.611
+          1081.064,
+          1011.477,
+          982.278,
+          958.58,
+          1042.992
         ],
-        "median_ms": 755.611,
-        "mean_ms": 767.929,
-        "min_ms": 739.496,
-        "max_ms": 801.891,
+        "median_ms": 1011.477,
+        "mean_ms": 1015.278,
+        "min_ms": 958.58,
+        "max_ms": 1081.064,
         "generated_tokens": 64,
-        "median_tokens_per_second": 84.7,
+        "median_tokens_per_second": 63.274,
         "gpu_states": [
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 52.0,
-              "temperature_celsius": 65,
-              "utilization_percent": 11
+              "pstate": "P3",
+              "sm_clock_mhz": 1815,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.77,
+              "temperature_celsius": 72,
+              "utilization_percent": 95
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.05,
-              "temperature_celsius": 65,
+              "pstate": "P3",
+              "sm_clock_mhz": 1792,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.94,
+              "temperature_celsius": 72,
               "utilization_percent": 91
-            }
+            },
+            "peak_memory_allocated_bytes": 1033845248
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 49.09,
-              "temperature_celsius": 65,
-              "utilization_percent": 10
+              "pstate": "P3",
+              "sm_clock_mhz": 1815,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.42,
+              "temperature_celsius": 72,
+              "utilization_percent": 83
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 49.58,
-              "temperature_celsius": 65,
+              "pstate": "P3",
+              "sm_clock_mhz": 1260,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.26,
+              "temperature_celsius": 72,
               "utilization_percent": 94
-            }
+            },
+            "peak_memory_allocated_bytes": 1033845248
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.62,
-              "temperature_celsius": 66,
-              "utilization_percent": 29
+              "pstate": "P3",
+              "sm_clock_mhz": 1702,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.15,
+              "temperature_celsius": 73,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 49.0,
-              "temperature_celsius": 65,
-              "utilization_percent": 87
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1732,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.32,
+              "temperature_celsius": 72,
+              "utilization_percent": 97
+            },
+            "peak_memory_allocated_bytes": 1033845248
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.99,
-              "temperature_celsius": 65,
-              "utilization_percent": 0
+              "pstate": "P3",
+              "sm_clock_mhz": 1612,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.15,
+              "temperature_celsius": 72,
+              "utilization_percent": 67
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.83,
-              "temperature_celsius": 66,
+              "pstate": "P3",
+              "sm_clock_mhz": 1680,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.0,
+              "temperature_celsius": 72,
+              "utilization_percent": 95
+            },
+            "peak_memory_allocated_bytes": 1033845248
+          },
+          {
+            "before": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1852,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.06,
+              "temperature_celsius": 74,
+              "utilization_percent": 100
+            },
+            "after": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1822,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.21,
+              "temperature_celsius": 74,
               "utilization_percent": 92
-            }
-          },
-          {
-            "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.52,
-              "temperature_celsius": 66,
-              "utilization_percent": 44
             },
-            "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.3,
-              "temperature_celsius": 66,
-              "utilization_percent": 80
-            }
+            "peak_memory_allocated_bytes": 1033845248
           }
         ]
       },
-      "speedup": 1.232,
+      "input_tokens": 13,
+      "speedup": 1.003,
       "token_identical": true,
       "baseline_output_sha256": "26f0be113fa4aa901fac15bd0bb327356794c7b9032371c84222e25e93fbc1a9",
       "optimized_output_sha256": "26f0be113fa4aa901fac15bd0bb327356794c7b9032371c84222e25e93fbc1a9",
@@ -719,219 +752,230 @@
     {
       "baseline": {
         "runs_ms": [
-          317.479,
-          267.772,
-          264.661,
-          261.856,
-          336.34
+          323.303,
+          426.247,
+          415.288,
+          407.279,
+          405.479
         ],
-        "median_ms": 267.772,
-        "mean_ms": 289.622,
-        "min_ms": 261.856,
-        "max_ms": 336.34,
+        "median_ms": 407.279,
+        "mean_ms": 395.519,
+        "min_ms": 323.303,
+        "max_ms": 426.247,
         "generated_tokens": 13,
-        "median_tokens_per_second": 48.549,
+        "median_tokens_per_second": 31.919,
         "gpu_states": [
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 38.39,
-              "temperature_celsius": 65,
-              "utilization_percent": 3
+              "pstate": "P3",
+              "sm_clock_mhz": 1612,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.26,
+              "temperature_celsius": 75,
+              "utilization_percent": 59
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 37.77,
-              "temperature_celsius": 66,
-              "utilization_percent": 37
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1695,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.5,
+              "temperature_celsius": 75,
+              "utilization_percent": 59
+            },
+            "peak_memory_allocated_bytes": 1030981120
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1222,
-              "memory_clock_mhz": 7000,
-              "power_watts": 26.39,
-              "temperature_celsius": 63,
-              "utilization_percent": 0
+              "pstate": "P3",
+              "sm_clock_mhz": 1777,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.17,
+              "temperature_celsius": 75,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1162,
-              "memory_clock_mhz": 7000,
-              "power_watts": 21.32,
-              "temperature_celsius": 62,
-              "utilization_percent": 29
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1470,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.11,
+              "temperature_celsius": 75,
+              "utilization_percent": 43
+            },
+            "peak_memory_allocated_bytes": 1030981120
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1162,
-              "memory_clock_mhz": 7000,
-              "power_watts": 19.89,
-              "temperature_celsius": 62,
-              "utilization_percent": 27
+              "pstate": "P3",
+              "sm_clock_mhz": 1837,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.24,
+              "temperature_celsius": 76,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1447,
-              "memory_clock_mhz": 7000,
-              "power_watts": 20.18,
-              "temperature_celsius": 62,
-              "utilization_percent": 54
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1582,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.35,
+              "temperature_celsius": 76,
+              "utilization_percent": 48
+            },
+            "peak_memory_allocated_bytes": 1030981120
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1447,
-              "memory_clock_mhz": 7000,
-              "power_watts": 20.39,
-              "temperature_celsius": 62,
-              "utilization_percent": 13
+              "pstate": "P3",
+              "sm_clock_mhz": 1395,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.18,
+              "temperature_celsius": 76,
+              "utilization_percent": 52
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1447,
-              "memory_clock_mhz": 7000,
-              "power_watts": 21.59,
-              "temperature_celsius": 62,
-              "utilization_percent": 37
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1815,
+              "memory_clock_mhz": 5500,
+              "power_watts": 26.62,
+              "temperature_celsius": 76,
+              "utilization_percent": 55
+            },
+            "peak_memory_allocated_bytes": 1030981120
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1447,
-              "memory_clock_mhz": 7000,
-              "power_watts": 21.26,
-              "temperature_celsius": 62,
-              "utilization_percent": 17
+              "pstate": "P3",
+              "sm_clock_mhz": 1410,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.19,
+              "temperature_celsius": 76,
+              "utilization_percent": 51
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1327,
-              "memory_clock_mhz": 7000,
-              "power_watts": 22.92,
-              "temperature_celsius": 62,
-              "utilization_percent": 36
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1740,
+              "memory_clock_mhz": 5500,
+              "power_watts": 26.65,
+              "temperature_celsius": 76,
+              "utilization_percent": 52
+            },
+            "peak_memory_allocated_bytes": 1030981120
           }
         ]
       },
       "optimized": {
         "runs_ms": [
-          100.52,
-          169.205,
-          130.953,
-          129.701,
-          126.507
+          211.729,
+          161.209,
+          191.196,
+          169.679,
+          139.514
         ],
-        "median_ms": 129.701,
-        "mean_ms": 131.377,
-        "min_ms": 100.52,
-        "max_ms": 169.205,
+        "median_ms": 169.679,
+        "mean_ms": 174.666,
+        "min_ms": 139.514,
+        "max_ms": 211.729,
         "generated_tokens": 13,
-        "median_tokens_per_second": 100.23,
+        "median_tokens_per_second": 76.615,
         "gpu_states": [
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 37.77,
-              "temperature_celsius": 66,
-              "utilization_percent": 37
+              "pstate": "P3",
+              "sm_clock_mhz": 1582,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.34,
+              "temperature_celsius": 75,
+              "utilization_percent": 68
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1560,
-              "memory_clock_mhz": 7000,
-              "power_watts": 37.72,
-              "temperature_celsius": 66,
-              "utilization_percent": 10
-            }
-          },
-          {
-            "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1560,
-              "memory_clock_mhz": 7000,
-              "power_watts": 36.48,
-              "temperature_celsius": 63,
-              "utilization_percent": 10
-            },
-            "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1342,
-              "memory_clock_mhz": 7000,
-              "power_watts": 32.56,
-              "temperature_celsius": 63,
-              "utilization_percent": 13
-            }
-          },
-          {
-            "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1447,
-              "memory_clock_mhz": 7000,
-              "power_watts": 20.27,
-              "temperature_celsius": 62,
-              "utilization_percent": 8
-            },
-            "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1447,
-              "memory_clock_mhz": 7000,
-              "power_watts": 20.18,
-              "temperature_celsius": 62,
-              "utilization_percent": 10
-            }
-          },
-          {
-            "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1447,
-              "memory_clock_mhz": 7000,
-              "power_watts": 19.27,
-              "temperature_celsius": 62,
-              "utilization_percent": 3
-            },
-            "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1447,
-              "memory_clock_mhz": 7000,
-              "power_watts": 20.25,
-              "temperature_celsius": 62,
-              "utilization_percent": 13
-            }
-          },
-          {
-            "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1260,
-              "memory_clock_mhz": 7000,
-              "power_watts": 22.65,
-              "temperature_celsius": 62,
-              "utilization_percent": 16
-            },
-            "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1162,
-              "memory_clock_mhz": 7000,
-              "power_watts": 21.04,
-              "temperature_celsius": 62,
+              "pstate": "P3",
+              "sm_clock_mhz": 1582,
+              "memory_clock_mhz": 5500,
+              "power_watts": 27.76,
+              "temperature_celsius": 75,
               "utilization_percent": 6
-            }
+            },
+            "peak_memory_allocated_bytes": 1035260416
+          },
+          {
+            "before": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1560,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.29,
+              "temperature_celsius": 75,
+              "utilization_percent": 68
+            },
+            "after": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1560,
+              "memory_clock_mhz": 5500,
+              "power_watts": 27.69,
+              "temperature_celsius": 75,
+              "utilization_percent": 7
+            },
+            "peak_memory_allocated_bytes": 1035260416
+          },
+          {
+            "before": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1800,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.11,
+              "temperature_celsius": 76,
+              "utilization_percent": 87
+            },
+            "after": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1800,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.78,
+              "temperature_celsius": 76,
+              "utilization_percent": 15
+            },
+            "peak_memory_allocated_bytes": 1035260416
+          },
+          {
+            "before": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1785,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.52,
+              "temperature_celsius": 76,
+              "utilization_percent": 100
+            },
+            "after": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1860,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.2,
+              "temperature_celsius": 76,
+              "utilization_percent": 14
+            },
+            "peak_memory_allocated_bytes": 1035260416
+          },
+          {
+            "before": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1567,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.31,
+              "temperature_celsius": 76,
+              "utilization_percent": 66
+            },
+            "after": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1567,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.39,
+              "temperature_celsius": 76,
+              "utilization_percent": 19
+            },
+            "peak_memory_allocated_bytes": 1035260416
           }
         ]
       },
-      "speedup": 2.065,
+      "input_tokens": 18,
+      "speedup": 2.4,
       "token_identical": true,
       "baseline_output_sha256": "96f011f713d616be1cb6a6b84246ad4f60bf3668b0e379d3152e724e0c44ca18",
       "optimized_output_sha256": "96f011f713d616be1cb6a6b84246ad4f60bf3668b0e379d3152e724e0c44ca18",
@@ -949,219 +993,230 @@
     {
       "baseline": {
         "runs_ms": [
-          821.218,
-          830.107,
-          816.283,
-          790.94,
-          761.412
+          1336.59,
+          1328.565,
+          1170.684,
+          1219.025,
+          1209.918
         ],
-        "median_ms": 816.283,
-        "mean_ms": 803.992,
-        "min_ms": 761.412,
-        "max_ms": 830.107,
+        "median_ms": 1219.025,
+        "mean_ms": 1252.957,
+        "min_ms": 1170.684,
+        "max_ms": 1336.59,
         "generated_tokens": 64,
-        "median_tokens_per_second": 78.404,
+        "median_tokens_per_second": 52.501,
         "gpu_states": [
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 53.95,
-              "temperature_celsius": 67,
-              "utilization_percent": 62
+              "pstate": "P3",
+              "sm_clock_mhz": 1807,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.3,
+              "temperature_celsius": 78,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 54.38,
-              "temperature_celsius": 67,
-              "utilization_percent": 63
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1710,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.79,
+              "temperature_celsius": 78,
+              "utilization_percent": 25
+            },
+            "peak_memory_allocated_bytes": 1030982656
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.72,
-              "temperature_celsius": 68,
-              "utilization_percent": 55
+              "pstate": "P3",
+              "sm_clock_mhz": 1807,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.3,
+              "temperature_celsius": 78,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.93,
-              "temperature_celsius": 68,
+              "pstate": "P3",
+              "sm_clock_mhz": 1837,
+              "memory_clock_mhz": 5500,
+              "power_watts": 28.93,
+              "temperature_celsius": 78,
+              "utilization_percent": 29
+            },
+            "peak_memory_allocated_bytes": 1030982656
+          },
+          {
+            "before": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1747,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.66,
+              "temperature_celsius": 78,
+              "utilization_percent": 85
+            },
+            "after": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1485,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.44,
+              "temperature_celsius": 78,
+              "utilization_percent": 69
+            },
+            "peak_memory_allocated_bytes": 1030982656
+          },
+          {
+            "before": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1597,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.4,
+              "temperature_celsius": 79,
               "utilization_percent": 66
-            }
+            },
+            "after": {
+              "pstate": "P3",
+              "sm_clock_mhz": 1732,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.84,
+              "temperature_celsius": 79,
+              "utilization_percent": 61
+            },
+            "peak_memory_allocated_bytes": 1030982656
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.69,
-              "temperature_celsius": 68,
-              "utilization_percent": 66
+              "pstate": "P3",
+              "sm_clock_mhz": 1770,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.18,
+              "temperature_celsius": 79,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1950,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.6,
-              "temperature_celsius": 68,
-              "utilization_percent": 70
-            }
-          },
-          {
-            "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1950,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.24,
-              "temperature_celsius": 68,
-              "utilization_percent": 7
+              "pstate": "P3",
+              "sm_clock_mhz": 1747,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.26,
+              "temperature_celsius": 79,
+              "utilization_percent": 61
             },
-            "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1950,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.2,
-              "temperature_celsius": 68,
-              "utilization_percent": 67
-            }
-          },
-          {
-            "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1950,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.94,
-              "temperature_celsius": 68,
-              "utilization_percent": 15
-            },
-            "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1950,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.42,
-              "temperature_celsius": 68,
-              "utilization_percent": 64
-            }
+            "peak_memory_allocated_bytes": 1030982656
           }
         ]
       },
       "optimized": {
         "runs_ms": [
-          668.834,
-          698.286,
-          671.502,
-          721.046,
-          690.748
+          1029.73,
+          1116.63,
+          1193.63,
+          2042.402,
+          1112.423
         ],
-        "median_ms": 690.748,
-        "mean_ms": 690.083,
-        "min_ms": 668.834,
-        "max_ms": 721.046,
+        "median_ms": 1116.63,
+        "mean_ms": 1298.963,
+        "min_ms": 1029.73,
+        "max_ms": 2042.402,
         "generated_tokens": 64,
-        "median_tokens_per_second": 92.653,
+        "median_tokens_per_second": 57.315,
         "gpu_states": [
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.69,
-              "temperature_celsius": 67,
-              "utilization_percent": 25
+              "pstate": "P3",
+              "sm_clock_mhz": 1590,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.55,
+              "temperature_celsius": 78,
+              "utilization_percent": 76
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 53.23,
-              "temperature_celsius": 67,
-              "utilization_percent": 85
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1387,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.48,
+              "temperature_celsius": 77,
+              "utilization_percent": 97
+            },
+            "peak_memory_allocated_bytes": 1034343936
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 48.61,
-              "temperature_celsius": 67,
-              "utilization_percent": 0
+              "pstate": "P3",
+              "sm_clock_mhz": 1560,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.36,
+              "temperature_celsius": 78,
+              "utilization_percent": 62
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1965,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.83,
-              "temperature_celsius": 68,
-              "utilization_percent": 55
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1125,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.03,
+              "temperature_celsius": 77,
+              "utilization_percent": 72
+            },
+            "peak_memory_allocated_bytes": 1034343936
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1950,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.6,
-              "temperature_celsius": 68,
-              "utilization_percent": 70
+              "pstate": "P3",
+              "sm_clock_mhz": 1830,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.24,
+              "temperature_celsius": 79,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1950,
-              "memory_clock_mhz": 7000,
-              "power_watts": 54.52,
-              "temperature_celsius": 68,
+              "pstate": "P3",
+              "sm_clock_mhz": 1770,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.17,
+              "temperature_celsius": 78,
               "utilization_percent": 95
-            }
+            },
+            "peak_memory_allocated_bytes": 1034343936
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1912,
-              "memory_clock_mhz": 7000,
-              "power_watts": 51.71,
-              "temperature_celsius": 68,
-              "utilization_percent": 41
+              "pstate": "P3",
+              "sm_clock_mhz": 1837,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.32,
+              "temperature_celsius": 79,
+              "utilization_percent": 100
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1950,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.5,
-              "temperature_celsius": 68,
-              "utilization_percent": 93
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1815,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.38,
+              "temperature_celsius": 79,
+              "utilization_percent": 87
+            },
+            "peak_memory_allocated_bytes": 1034343936
           },
           {
             "before": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1950,
-              "memory_clock_mhz": 7000,
-              "power_watts": 50.36,
-              "temperature_celsius": 68,
-              "utilization_percent": 6
+              "pstate": "P3",
+              "sm_clock_mhz": 1740,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.82,
+              "temperature_celsius": 80,
+              "utilization_percent": 89
             },
             "after": {
-              "pstate": "P0",
-              "sm_clock_mhz": 1950,
-              "memory_clock_mhz": 7000,
-              "power_watts": 52.22,
-              "temperature_celsius": 68,
-              "utilization_percent": 59
-            }
+              "pstate": "P3",
+              "sm_clock_mhz": 1657,
+              "memory_clock_mhz": 5500,
+              "power_watts": 29.32,
+              "temperature_celsius": 79,
+              "utilization_percent": 95
+            },
+            "peak_memory_allocated_bytes": 1034343936
           }
         ]
       },
-      "speedup": 1.182,
+      "input_tokens": 15,
+      "speedup": 1.092,
       "token_identical": true,
       "baseline_output_sha256": "7c5d0599b8d4881f3206edc17ac623aa78981e323b411aa3b41a504c1bacf59f",
       "optimized_output_sha256": "7c5d0599b8d4881f3206edc17ac623aa78981e323b411aa3b41a504c1bacf59f",
